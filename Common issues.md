@@ -1,8 +1,8 @@
 ## xcrun: error: invalid developer path
-This is an error occuring only on MacOS. It's easy to fix though. Just run the following snippet in the terminal. `xcode-select --install` See #64 as an example.
+This is an error occurring only on macOS. It's easy to fix though. Just run the following snippet in the terminal. `xcode-select --install` See #64 as an example.
 
 ## Error: spansSync git ENOENT
-This is occurs, when the plugin can't find the git executable. It takes it from the PATH. Head over to [[installation]] to see if everything is properly installed for your platform.
+This occurs, when the plugin can't find the git executable. It takes it from the PATH. Head over to [[installation]] to see if everything is properly installed for your platform.
 
 ## Infinite pulling/pushing with no error
-That's most of time caused by authentication problems. On Linux/MacOS you have to cache the credentials manually or use ssh and add it to the `ssh-agent`.  See [[home#SSH-Authentication]]
+That's most time caused by authentication problems. On Linux/macOS you have to cache the credentials manually or use ssh and add it to the `ssh-agent`.  See [[home#SSH-Authentication]]
