@@ -1,3 +1,8 @@
+
+
+> :warning: **Warning**
+> This version is outdated. Please refer to the documentation [here](https://publish.obsidian.md/git-doc)
+
 # Obsidian-Git Documentation
 - [[Installation]]
 - [[Common issues]]
